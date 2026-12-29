@@ -1,0 +1,13 @@
+# dependencies
+node_modules/
+
+# secrets (VAPID keys)
+.env
+.env.*
+
+# logs
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
